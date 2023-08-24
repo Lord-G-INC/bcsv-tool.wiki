@@ -60,7 +60,7 @@ These are the arguments you can specify when using `bcsv-tool`:
 | ------ | -------- |
 | -i | *Required*. The path to the input file. |
 | -o | *Required*. The path to the output file. |
-| -l | *Required*. The path to the lookup table that needs to be used. The lookup table from the parent's folder (`lookup_supermariogalaxy.txt`) should be used.<br>*Note*: Out of the box, only hashes from Super Mario Galaxy (2) can be looked up. For any unknown hashes their corresponding address gets displayed instead.
+| -l | *Heavily recommended for BCSV -> CSV*. The path to the lookup table that needs to be used. The lookup table from the parent's folder (`lookup_supermariogalaxy.txt`) should be used.<br>*Note*: Out of the box, only hashes from Super Mario Galaxy (2) can be looked up. For any unknown hashes their corresponding address gets displayed instead.
 | -e | *Strongly recommended*. Switch endians from your system default. |
 | -m | The mask that should be used for the values in the BCSV. If no mask is specified, u32::MAX is used (4294967295).
 | -h | Does not convert any files, and shows a help screen.
