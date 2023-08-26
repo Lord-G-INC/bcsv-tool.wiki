@@ -21,14 +21,14 @@ For more information, try '--help'.
 ```
 
 # Converting files
-Most `.bcsv`files are usually found in a `.arc` file which you have to extract yourself first.
+Most `.bcsv` files are usually found in a `.arc` file which you have to extract yourself first.
 
 After doing that, the command for converting a file is always the following:
 ```bash
 ./bcsv-tool -i <PathToInputFile> -o <PathToOutputFile> -l <PathToLookupTable> -e
 ```
 The supported file types are:
-- `.csv` - The standard table format
+- `.csv`, `.xlsx` (only export) - The standard table format
 - `.bcsv`, `.tbl`, `.banmt`, `.pa`, `.` - Nintendo's BCSV format
 
 Note that the `-e` flag is present here as well. The reason for this is to switch endians.
