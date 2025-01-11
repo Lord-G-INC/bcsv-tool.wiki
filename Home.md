@@ -66,4 +66,4 @@ These are the arguments you can specify when using `bcsv-tool`:
 | -h | Does not convert any files, and shows a help screen.
 | -V | Does not convert any files, and shows the current version used.
 | -u | *BCSV -> CSV only*. Makes Char/Shorts print as UNSIGNED.
-| -d | *For CSV operations only* The Delimiter for Reading/Writing CSV files 
+| -d | *For CSV operations only*. The Delimiter for Reading/Writing CSV files 
